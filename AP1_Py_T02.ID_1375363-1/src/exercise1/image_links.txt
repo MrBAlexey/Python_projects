@@ -1,0 +1,7 @@
+./img
+https://bad-link-no-website-here.strange/img.png
+
+Рабочие:
+https://media.istockphoto.com/id/1322819264/ru/%D1%84%D0%BE%D1%82%D0%BE/%D0%BB%D0%BE%D1%88%D0%B0%D0%B4%D1%8C-%D0%B2-%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B5.jpg?s=1024x1024&w=is&k=20&c=QF04qwnH3WPc9Q080pXSmJCZM_tThymVDg_q07Dw24M=
+https://upload.wikimedia.org/wikipedia/commons/3/3d/%D0%9D%D0%B5%D1%82_%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F.jpg
+https://million-wallpapers.ru/wallpapers/5/14/11086117798993409920/oduvanchiki-raspustilis-v-pole-goluboe-nebo-i-oblaka.jpg
